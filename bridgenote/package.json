@@ -1,0 +1,16 @@
+{
+  "name": "bridgenote",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "echo \"Use frontend/ and backend/ dev scripts.\"",
+    "build": "echo \"Define build scripts in frontend/ and backend/.\"",
+    "test": "echo \"No tests configured yet.\""
+  }
+}
